@@ -28,7 +28,8 @@ test("worker validates typed links and preserves review status", () => {
   assert.match(source, /supports\|contradicts\|causes\|evolves_to\|related/);
   assert.match(source, /status: link\.status === "resolved" \? "resolved" : "pending"/);
   assert.match(source, /seenTargets\.has\(link\.to\)/);
-  assert.match(source, /max_tokens: 2048/);
+  assert.match(source, /maxTokens = 2048/);
+  assert.match(source, /max_tokens: maxTokens/);
 });
 
 test("worker does not allow wildcard browser origins", () => {
