@@ -8,6 +8,7 @@ binding = "AI"
 [vars]
 # Set this to the deployed web/app origin when browser access is enabled.
 ALLOWED_ORIGIN = "https://www.knowtes.lat"
+BACKEND_API_URL = "https://knowtes-backend-production.up.railway.app"
 
 # Set your Anthropic key via:
 #   npx wrangler secret put ANTHROPIC_API_KEY
